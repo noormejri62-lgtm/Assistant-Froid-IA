@@ -1,0 +1,6 @@
+streamlit
+pandas
+numpy
+plotly
+CoolProp
+scikit-learn
